@@ -1,0 +1,13 @@
+{
+  "name": "farm-ai-workspace",
+  "private": true,
+  "scripts": {
+    "frontend:dev": "cmd /c npm --prefix frontend run dev",
+    "frontend:build": "cmd /c npm --prefix frontend run build",
+    "frontend:preview": "cmd /c npm --prefix frontend run preview",
+    "backend:dev": "powershell -Command \"& 'C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\python\\bin\\python.exe' backend\\run.py\"",
+    "backend:test": "powershell -Command \"$env:PYTHONPATH='C:\\Users\\sai\\AppData\\Roaming\\Python\\Python311\\site-packages'; & 'C:\\Program Files\\Blender Foundation\\Blender 4.4\\4.4\\python\\bin\\python.exe' -m unittest backend.tests.test_farm_api\"",
+    "build": "cmd /c npm --prefix frontend run build",
+    "start": "cmd /c npm run build && python run.py"
+  }
+}
